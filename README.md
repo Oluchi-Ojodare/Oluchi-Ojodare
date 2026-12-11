@@ -27,7 +27,21 @@ My work keeps returning to one question: **when can a data-driven system be trus
 
 ## Selected projects
 
-### 1. Volunteer and Disaster Response Database
+### 1. Prioritising High Risk Credit Accounts
+*Fall 2026 competition · Python · MSBA team entry · second place*
+
+<a href="https://github.com/Oluchi-Ojodare/amex-credit-risk-2026"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/amex-credit-risk-2026/main/figures/04_policy_tiers.png" alt="Rate of later serious delinquency across four account-management tiers" width="100%"></a>
+
+**Business question.** A card issuer labels 15.1% of its portfolio High Risk but has no systematic way to turn that label into account-management decisions. Which accounts deserve attention first, and what should be done for each?
+**What I did.** Audited and joined three files covering 36,457 clients and 777,715 monthly credit records, then rebuilt the issuer's High Risk labels with 100% agreement so the analysis rested on the outcome it actually assigned. Built behavioural features from months 1 to 6 against outcomes from month 7 onward to prevent leakage, and compared application fields, payment behaviour and both together. Screened the proposed rule with seven fair-lending and ability-to-pay tests, and scored four policy options against six weighted criteria.
+**What I found.** The High Risk label hides two populations: 3,347 of 5,516 labelled clients have never used the card, and only 302 ever reached 90 days past due, so they need different responses. Application fields carry almost no signal (all 22 score below 0.02 Information Value), while early payment behaviour does (AUC 0.691 application only, 0.766 behaviour only, 0.826 combined). Accounts with one early slip that is getting worse later defaulted at 7.51%, against 0.62% for accounts with no slips. Reviewing 4.6% of the portfolio flags 47.7% of future serious delinquencies, an in-sample figure that the write-up labels as such.
+**Skills shown:** data integrity audit, leakage-safe feature engineering, Information Value and classification, fair-lending screening, decision analysis, recommendations for a business audience.
+Independent student competition project, not affiliated with American Express. The client data is not included.
+[Repository, analysis code and full findings](https://github.com/Oluchi-Ojodare/amex-credit-risk-2026)
+
+---
+
+### 2. Volunteer and Disaster Response Database
 *MIS 531 · Oracle APEX, PL/SQL · team of three*
 
 <a href="https://github.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db/main/docs/images/er_diagram.jpg" alt="Entity-relationship diagram for the volunteer and disaster response database" width="100%"></a>
@@ -40,7 +54,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 2. Predicting First-Time NBA All-Stars
+### 3. Predicting First-Time NBA All-Stars
 *MIS 545 · Python, SHAP, Streamlit · team project*
 
 <a href="https://github.com/Oluchi-Ojodare/nba-allstar"><img src="assets/nba_app.png" alt="Streamlit app ranking emerging NBA players by predicted All-Star potential" width="100%"></a>
@@ -53,7 +67,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 3. What Explains Perceived Governance?
+### 4. What Explains Perceived Governance?
 *BNAN 565 · R · team of three*
 
 <a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="assets/governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
@@ -67,7 +81,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 4. Do Good Predictions Come with Stable Explanations?
+### 5. Do Good Predictions Come with Stable Explanations?
 *Python · survival analysis · scikit-survival*
 
 <a href="https://github.com/Oluchi-Ojodare/survival-analysis-explainability"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/survival-analysis-explainability/main/images/02_feature_importance_stability.png" alt="Feature-importance ranking stability across training sample sizes and survival models" width="100%"></a>
@@ -80,7 +94,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 5. Titanic Survival Predictor
+### 6. Titanic Survival Predictor
 *Python, scikit-learn, Streamlit*
 
 <a href="https://github.com/Oluchi-Ojodare/Titanic_explainability_app"><img src="assets/titanic_app.png" alt="Streamlit app comparing survival predictions from three models for one passenger" width="70%"></a>
