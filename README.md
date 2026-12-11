@@ -43,7 +43,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 ### 2. Predicting First-Time NBA All-Stars
 *MIS 545 · Python, SHAP, Streamlit · team project*
 
-<a href="https://github.com/Oluchi-Ojodare/nba-allstar"><img src="assets/nba_app.png" alt="Streamlit app ranking emerging NBA players by predicted All-Star potential" width="100%"></a>
+<a href="https://github.com/Oluchi-Ojodare/nba-allstar"><img src="nba_app.png" alt="Streamlit app ranking emerging NBA players by predicted All-Star potential" width="100%"></a>
 
 **Business question.** Which mid-salary players who have never been All-Stars are most likely to earn a first selection in the next two seasons? Teams and analysts could use the answer to spot undervalued talent.
 **What I did.** Merged six source files from two public datasets into one table of player-seasons from 2000 to 2024 (97.7% matched to salary). Compared logistic regression, random forest and gradient boosting with a chronological split and gap seasons to avoid leakage, then ran a walk-forward backtest over 2006 to 2024.
@@ -56,7 +56,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 ### 3. What Explains Perceived Governance?
 *BNAN 565 · R · team of three*
 
-<a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="assets/governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
+<a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
 <sub>Chart drawn from the final model's printed output (<code>governance_output.txt</code>) in the repository.</sub>
 
 **Business question.** Which country characteristics explain differences in perceived governance (Corruption Perceptions Index 2025) across 182 countries, and which countries do not fit the pattern?
@@ -83,7 +83,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 ### 5. Titanic Survival Predictor
 *Python, scikit-learn, Streamlit*
 
-<a href="https://github.com/Oluchi-Ojodare/Titanic_explainability_app"><img src="assets/titanic_app.png" alt="Streamlit app comparing survival predictions from three models for one passenger" width="70%"></a>
+<a href="https://github.com/Oluchi-Ojodare/Titanic_explainability_app"><img src="titanic_app.png" alt="Streamlit app comparing survival predictions from three models for one passenger" width="70%"></a>
 
 **What it does.** Lets a user enter a passenger's details and compare the survival probability from a decision tree, a random forest and a logistic regression side by side. The same passenger can get quite different probabilities from different models, which is the point of showing them together.
 **Skills shown:** model packaging, interface design for non-technical users, communicating model uncertainty.
