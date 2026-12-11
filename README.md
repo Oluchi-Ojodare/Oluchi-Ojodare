@@ -1,101 +1,152 @@
-# Data Analyst
+<h1 align="center">Oluchi Ojodare</h1>
+<p align="center"><b>Business Analyst · Information Systems Researcher</b><br>
+8+ years of business analytics experience · MS in Business Analytics, University of Arizona (May 2027)</p>
 
-## EDUCATION
-### BSc, Economics and Development Studies 
-2014 - 2018
-Federal University Otuoke
-#### Relevant Coursework: Statistics, Econometrics, Research Methods, Microeconomics, Macroeconomics
-#### Grade: First class (4.6 out of 5.0 CGPA)
+---
 
-## WORK EXPERIENCE
-### Data Analyst
-Freelance - Remote 
-2019 - Present
-- Worked with clients across various industries including retail, healthcare, finance on short and 
-long-term data projects
-- Extracted and transformed raw data using MS Excel and SQL, understood the data, identified and 
-conveyed any data trends, values or themes.
-- Cleaned, and analyzed datasets, and also created insightful visualizations using Excel, SQL, 
-and Power BI for businesses
-- Creatively designed and built insightful reports using Google applications on a regular and ad-hoc 
-basis to enable day-to-day operational management and support new propositions
-- Worked independently on specific projects, from the scoping of requirements through to final 
-delivery of solid reports. This involved managing stakeholder expectations of all levels, personal 
-skills development and delivering within agreed timescales.
+## About
 
-#### Notable Projects:
-- Analyzed 4 years of monthly coffee sales data for a national cafe chain to determine growth 
-trends and seasonal patterns. Built interactive Power BI dashboard visualizing total sales over 
-time, sales by country (USA, Ireland, UK) and top 5 customers. Dashboard insights showed fall 
-months having lowest sales across countries and customer segments.
-- Combined 3 years sales data from over 100 bike stores with demographic information on target 
-customer profiles per location. Enabled customized product mix and marketing strategy per 
-store, lifting overall bike sales by 8% year-over-year.
+I help organizations make decisions they can defend. For more than eight years I have worked with retail, healthcare and finance clients to turn messy operational data into reports, dashboards and models that managers act on. I am now pairing that practice with research training in business analytics and information systems.
 
-### Senior Business and Customer communication Care Executive 
-Isonxperiences, Ibadan, Oyo State
-2020 - 2023
-- Built rapport with business clients and customers, handled their queries, escalated
-appropriately and saw to all queries being resolved within 24 hours
-- Rebuilt broken organization-customer relationships by identifying factors of fall-outs and 
-appropriately presenting resolution ideas to stakeholders 
-- Identified areas to improve customer experience and highlighted to Team Leaders
-- Utilized company resources and managed team to respond to minimum of 300 queries every 
-week
-- Provided on the job training to new team members as mentor
-- Hit and exceeded department KPIs by 20% in the last 5 months
+My work keeps returning to one question: **when can a data-driven system be trusted?** That covers how a database is designed so bad data cannot get in, whether a model's explanations stay stable when the data changes, and how far a prediction should be believed. The projects below are where I have been working on it.
 
-### Graduate Assistant 
-University of Ilorin, Kwara State
-2018 - 2019
-- Assisted lecturers in reviewing student performance
-- Advised students on coursework and research papers
+**Looking for:** business and data analyst roles, and PhD research in information systems and analytics.
 
-## PROJECTS
-#### - Movie Rental Analysis:
-This portfolio project aims to analyze a movie rental database through SQL queries and present key insights through a comprehensive Power BI report. The analysis covers various business questions to aid decision-making and improve overall business performance.
+---
 
-#### Click [here](https://github.com/Oluchi-Anyatonwu/Movie-Rental-Store-Analysis) to view full project.
+## Core skills
 
-![movie rental 2](https://github.com/Oluchi-Anyatonwu/Oluchi-Anyatonwu/assets/61971994/e5795e1a-bedc-4c14-993c-96126b587676)
+| | |
+|---|---|
+| **Analytics and modelling** | Multiple regression and assumption diagnostics · classification (logistic regression, decision trees, random forests, gradient boosting) · survival analysis · variable selection (stepwise BIC, best subsets, LASSO) · model explainability (SHAP, permutation importance) |
+| **Data and databases** | SQL · PL/SQL · Oracle APEX · ER modelling and normalization · triggers, procedures and constraints · data cleaning and migration planning |
+| **Tools** | R · Python · Streamlit · Power BI · Tableau · Excel · Google Workspace |
+| **Business practice** | Requirements analysis · KPI and dashboard design · stakeholder reporting · cost and rollout planning · project management (MSI certified) |
 
-#### - Global Heights Analysis:
-The Global Heights Analysis project aimed to provide a comprehensive understanding of height trends worldwide using a rich dataset encompassing sex, year, age group, mean height, uncertainty intervals, and standard errors. The primary goal was to uncover insights into temporal trends, sexual dimorphism, age-related patterns, and other factors influencing mean heights across different demographics.
+---
 
-#### Click [here](https://github.com/Oluchi-Anyatonwu/Global-heights-analysis) to view full project.
-![GLOBAL HEIGHTS DASHBOARD](https://github.com/Oluchi-Anyatonwu/Oluchi-Anyatonwu/assets/61971994/057080a8-bf7a-4977-9a40-5967fa7d2587)
+## Selected projects
 
-## VOLUNTEER EXPERIENCE
-### SDGs Volunteer 
-World Largest Lesson
-2019 - Present
-- Organized and facilitated discussion groups to raise awareness on Sustainable Development 
-Goals
-- Created inclusive discussion frameworks and implemented engaging patterns
-- Educated groups on specific SDGs and actionable steps to support goals
-- Tracked participation and documented quantitative impact data
-- Submitted comprehensive qualitative and quantitative impact reports
+### 1. Volunteer and Disaster Response Database
+*MIS 531 · Oracle APEX, PL/SQL · team of three*
 
-### State Champion
-Connected Development (CODE)
-2020 - Present
-- Led high-impact advocacy visits to ministries and agencies across Kwara State
-- Prepared talking points and discussion guides for meetings with lawmakers
-- Engaged directors and budget officers on issues of transparency and FOI adoption
+<a href="https://github.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db/main/docs/images/er_diagram.jpg" alt="Entity-relationship diagram for the volunteer and disaster response database" width="100%"></a>
 
-## SKILLS
-SQL | MS Excel | Statistical Analysis | Data Visualization | Communication
+**Business problem.** A regional disaster-response operation tracks volunteers, shelters, assistance cases and deliveries across many incidents. Scattered spreadsheets cannot answer which volunteers worked which operation, or whether a delivery was booked against the right incident.
+**What I built.** A normalized design of 28 entity classes and 30 tables, with requirements traced to 28 information needs, a full data dictionary, 13 business reports, five data-entry screens and a report of more than 100 pages. Business rules that foreign keys cannot express are enforced in PL/SQL: a delivery must belong to the same incident as its operation and shelter, and a volunteer cannot hold overlapping assignments. I tested each trigger against valid and invalid records and kept the test output in the report.
+**Skills shown:** requirements analysis, conceptual and logical design, integrity constraints, PL/SQL, report design, rollout and cost planning.
+It is a course project with fictional data and is not affiliated with the American Red Cross.
+[Repository, report and live report pages](https://github.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db)
 
-## CERTIFICATIONS
-- Ibadan Data Analytics Bootcamp (September – December, 2023)
-- Data Analytics Professional Certificate (April 2022) – Google
-- Foundations: Data, Data Everywhere (November 2021) - Google/Coursera.
-- Ask Questions to Make Data-Driven Decisions (November 2021) Google/Coursera.
-- Tableau Essential Training (February 2021) - LinkedIn Learning.
-- Learning Data Visualization (February 2021) - LinkedIn Learning.
-- Data Fluency; Exploring and Describing Data (January 2021) LinkedIn Learning.
-- Learning Data Analytics (January 2021) - LinkedIn Learning.
-- Essentials of Youth Work (October 2020) - A Partnership between the European Commission and the Council of Europe in the Field of Youth.
-- Project Management Essentials Certified (January 2020) - Management and Strategy Institute.
-- Microsoft Office 365 (December 2019) - African Development Bank Coding for Employment.
-- Fundamentals of Digital Marketing (November 2019) Google Digital Skills for Africa.
+---
+
+### 2. Predicting First-Time NBA All-Stars
+*MIS 545 · Python, SHAP, Streamlit · team project*
+
+<a href="https://github.com/Oluchi-Ojodare/nba-allstar"><img src="assets/nba_app.png" alt="Streamlit app ranking emerging NBA players by predicted All-Star potential" width="100%"></a>
+
+**Business question.** Which mid-salary players who have never been All-Stars are most likely to earn a first selection in the next two seasons? Teams and analysts could use the answer to spot undervalued talent.
+**What I did.** Merged six source files from two public datasets into one table of player-seasons from 2000 to 2024 (97.7% matched to salary). Compared logistic regression, random forest and gradient boosting with a chronological split and gap seasons to avoid leakage, then ran a walk-forward backtest over 2006 to 2024.
+**What I found.** On the 2021 to 2024 test seasons, ROC-AUC was 0.97 to 0.98, and about 4 of each season's top 10 ranked players became first-time All-Stars against a 2.4% base rate. Free-throw attempts, minutes, age and points were the strongest predictors. I delivered the model as an interactive app with season, model and salary filters.
+**Skills shown:** feature engineering, leakage control, imbalanced classification, backtesting, SHAP, app delivery.
+[Repository, notebook and results](https://github.com/Oluchi-Ojodare/nba-allstar)
+
+---
+
+### 3. What Explains Perceived Governance?
+*BNAN 565 · R · team of three*
+
+<a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="assets/governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
+<sub>Chart drawn from the final model's printed output (<code>governance_output.txt</code>) in the repository.</sub>
+
+**Business question.** Which country characteristics explain differences in perceived governance (Corruption Perceptions Index 2025) across 182 countries, and which countries do not fit the pattern?
+**What I did.** Built an explanatory multiple regression and tested it properly: Box-Tidwell linearity checks, generalized VIFs for multicollinearity, Koenker Breusch-Pagan for constant variance, and studentized residuals for outliers. Compared three variable-selection methods (stepwise BIC, best subsets, LASSO) before settling on the final model.
+**What I found.** Log GDP per capita, price level, civic engagement and region explain about 74% of the variation (R² = 0.740). Wealth carries the strongest evidence (t = 9.0). Libya scores 13 against a predicted 41.2, which marks it as a country whose governance is far worse than its economy would suggest.
+**Skills shown:** statistical modelling, diagnostics, model selection, interpretation for non-specialists, reproducible R.
+[Repository, script and full output](https://github.com/Oluchi-Ojodare/governance-regression)
+
+---
+
+### 4. Do Good Predictions Come with Stable Explanations?
+*Python · survival analysis · scikit-survival*
+
+<a href="https://github.com/Oluchi-Ojodare/survival-analysis-explainability"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/survival-analysis-explainability/main/images/02_feature_importance_stability.png" alt="Feature-importance ranking stability across training sample sizes and survival models" width="100%"></a>
+
+**Research question.** A model can predict well and still tell a different story about which factors matter each time it is retrained. How does training sample size affect predictive performance and the stability of feature-importance rankings, and do overlapping training samples make explanations look more stable than they are?
+**What I did.** Compared Cox proportional hazards, Random Survival Forest and Gradient-Boosted Survival models on the GBSG2 breast cancer dataset (686 patients, 299 events). Evaluated with Harrell's and Uno's C-index, time-dependent AUC and the integrated Brier score with bootstrap intervals. Measured explanation stability with Spearman correlation, weighted Kendall's tau and a tie-aware top-3 Jaccard index across 25 paired samples at four sample sizes.
+**What I found.** The models predicted about equally well (C-index 0.689 to 0.707, with intervals that do not separate them), but explanation agreement varied with model and sample size. Overlapping samples made rankings look more stable: at 200 patients, Cox agreement was 0.78 with overlapping samples against 0.64 with disjoint ones. The write-up states its limits, including a single dataset and non-independent repeated samples.
+**Skills shown:** experimental design, survival modelling, resampling, explainability, honest reporting of limitations.
+[Repository and notebook](https://github.com/Oluchi-Ojodare/survival-analysis-explainability)
+
+---
+
+### 5. Titanic Survival Predictor
+*Python, scikit-learn, Streamlit*
+
+<a href="https://github.com/Oluchi-Ojodare/Titanic_explainability_app"><img src="assets/titanic_app.png" alt="Streamlit app comparing survival predictions from three models for one passenger" width="70%"></a>
+
+**What it does.** Lets a user enter a passenger's details and compare the survival probability from a decision tree, a random forest and a logistic regression side by side. The same passenger can get quite different probabilities from different models, which is the point of showing them together.
+**Skills shown:** model packaging, interface design for non-technical users, communicating model uncertainty.
+[Repository](https://github.com/Oluchi-Ojodare/Titanic_explainability_app)
+
+---
+
+## Earlier analytics work
+
+| Project | What it shows |
+|---|---|
+| [Coffee Sales Dashboard](https://github.com/Oluchi-Ojodare/Coffee-Sales-Dashboard) | Four years of monthly sales for a national cafe chain in an interactive Power BI dashboard. It showed fall as the weakest season across countries and customer segments. |
+| [Movie Rental Store Analysis](https://github.com/Oluchi-Ojodare/Movie-Rental-Store-Analysis) | SQL analysis of a rental database with a Power BI report on business performance. |
+| [Global Heights Analysis](https://github.com/Oluchi-Ojodare/Global-heights-analysis) | Worldwide height trends by sex, age group and year, with uncertainty intervals. |
+
+---
+
+## Experience
+
+**Freelance Data Analyst** · Remote · 2019 to present
+- Delivered data projects for clients in retail, healthcare and finance, from scoping requirements to final reports.
+- Combined three years of sales from more than 100 bike stores with customer demographics, which supported a product-mix and marketing change that lifted sales 8% year over year.
+- Built Power BI dashboards and recurring reports in Excel, SQL and Google tools for day-to-day operational management.
+
+**Senior Business and Customer Communication Care Executive** · Isonxperiences · 2020 to 2023
+- Resolved at least 300 client queries a week within 24 hours, rebuilt strained client relationships by finding the causes of fall-outs, and exceeded department KPIs by 20% in the last five months.
+
+**Graduate Assistant** · University of Ilorin · 2018 to 2019
+- Reviewed student performance data and advised students on coursework and research papers.
+
+## Education
+
+**MS, Business Analytics** · University of Arizona · expected May 2027
+Coursework includes database design (MIS 531), data mining and machine learning (MIS 545) and regression (BNAN 565).
+
+**BSc, Economics and Development Studies** · Federal University Otuoke · 2014 to 2018
+First class (4.6 / 5.0 CGPA). Statistics, econometrics and research methods.
+
+## Community
+
+- **SDGs Volunteer**, World's Largest Lesson · 2019 to present: facilitated discussion groups and reported quantitative and qualitative impact.
+- **State Champion**, Connected Development (CODE) · 2020 to present: led advocacy visits to ministries and agencies in Kwara State on budget transparency and FOI adoption.
+
+<details>
+<summary>Certifications</summary>
+
+- Ibadan Data Analytics Bootcamp (September to December 2023)
+- Data Analytics Professional Certificate, Google (April 2022)
+- Foundations: Data, Data Everywhere, Google/Coursera (November 2021)
+- Ask Questions to Make Data-Driven Decisions, Google/Coursera (November 2021)
+- Tableau Essential Training, LinkedIn Learning (February 2021)
+- Learning Data Visualization, LinkedIn Learning (February 2021)
+- Data Fluency: Exploring and Describing Data, LinkedIn Learning (January 2021)
+- Learning Data Analytics, LinkedIn Learning (January 2021)
+- Essentials of Youth Work, European Commission and Council of Europe partnership (October 2020)
+- Project Management Essentials Certified, Management and Strategy Institute (January 2020)
+- Microsoft Office 365, African Development Bank Coding for Employment (December 2019)
+- Fundamentals of Digital Marketing, Google Digital Skills for Africa (November 2019)
+
+</details>
+
+---
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/oluchiojodare)
