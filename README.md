@@ -1,4 +1,4 @@
-<h1 align="center">Oluchi Ojodare</h1>
+<h1 align="center">Oluchi Grace Ojodare</h1>
 <p align="center"><b>Business Analyst · Information Systems Researcher</b><br>
 8+ years of business analytics experience · MS in Business Analytics, University of Arizona (May 2027)</p>
 
