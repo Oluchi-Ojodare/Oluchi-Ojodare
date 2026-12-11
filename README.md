@@ -49,7 +49,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 **What I did.** Merged six source files from two public datasets into one table of player-seasons from 2000 to 2024 (97.7% matched to salary). Compared logistic regression, random forest and gradient boosting with a chronological split and gap seasons to avoid leakage, then ran a walk-forward backtest over 2006 to 2024.
 **What I found.** On the 2021 to 2024 test seasons, ROC-AUC was 0.97 to 0.98, and about 4 of each season's top 10 ranked players became first-time All-Stars against a 2.4% base rate. Free-throw attempts, minutes, age and points were the strongest predictors. I delivered the model as an interactive app with season, model and salary filters.
 **Skills shown:** feature engineering, leakage control, imbalanced classification, backtesting, SHAP, app delivery.
-[Repository, notebook and results](https://github.com/Oluchi-Ojodare/nba-allstar)
+[Live app](https://nba-allstar.streamlit.app/) · [Repository, notebook and results](https://github.com/Oluchi-Ojodare/nba-allstar)
 
 ---
 
@@ -87,7 +87,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 **What it does.** Lets a user enter a passenger's details and compare the survival probability from a decision tree, a random forest and a logistic regression side by side. The same passenger can get quite different probabilities from different models, which is the point of showing them together.
 **Skills shown:** model packaging, interface design for non-technical users, communicating model uncertainty.
-[Repository](https://github.com/Oluchi-Ojodare/Titanic_explainability_app)
+[Live app](https://titanic-survival-explainability.streamlit.app/) · [Repository](https://github.com/Oluchi-Ojodare/Titanic_explainability_app)
 
 ---
 
