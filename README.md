@@ -1,6 +1,6 @@
 <h1 align="center">Oluchi Grace Ojodare</h1>
 <p align="center"><b>Business Analyst · Information Systems Researcher</b><br>
-8+ years of business analytics experience · MS in Business Analytics, University of Arizona (May 2027)</p>
+8+ years of experience · MS in Business Analytics, University of Arizona (May 2027)</p>
 
 ---
 
@@ -140,15 +140,15 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ## Experience
 
-**Freelance Data Analyst** · Remote · 2019 to present
+**Freelance Data Analyst** · Remote · 2019 to Oct 2025
 - Delivered data projects for clients in retail, healthcare and finance, from scoping requirements to final reports.
 - Combined three years of sales from more than 100 bike stores with customer demographics, which supported a product-mix and marketing change that lifted sales 8% year over year.
 - Built Power BI dashboards and recurring reports in Excel, SQL and Google tools for day-to-day operational management.
 
-**Senior Business and Customer Communication Care Executive** · Isonxperiences · 2020 to 2023
+**Senior Business and Customer Communication Care Executive** · iSON Xperiences · Mar 2020 to Nov 2023
 - Resolved at least 300 client queries a week within 24 hours, rebuilt strained client relationships by finding the causes of fall-outs, and exceeded department KPIs by 20% in the last five months.
 
-**Graduate Assistant** · University of Ilorin · 2018 to 2019
+**Graduate Assistant** · University of Ilorin · Nov 2018 to Oct 2019
 - Reviewed student performance data and advised students on coursework and research papers.
 
 ## Education
@@ -163,8 +163,8 @@ First class (4.6 / 5.0 CGPA). Statistics, econometrics and research methods.
 
 ## Community
 
-- **SDGs Volunteer**, World's Largest Lesson · 2019 to present: facilitated discussion groups and reported quantitative and qualitative impact.
-- **State Champion**, Connected Development (CODE) · 2020 to present: led advocacy visits to ministries and agencies in Kwara State on budget transparency and FOI adoption.
+- **SDGs Volunteer**, World's Largest Lesson · Nov 2020 to Dec 2021: facilitated discussion groups and reported quantitative and qualitative impact.
+- **State Champion**, Connected Development (CODE) · Jun 2021 to Dec 2021: led advocacy visits to ministries and agencies in Kwara State on budget transparency and FOI adoption.
 
 <details>
 <summary>Certifications</summary>
