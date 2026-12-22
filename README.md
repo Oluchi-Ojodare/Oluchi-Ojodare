@@ -140,8 +140,9 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ## Experience
 
-**Lead Analyst** · Bloom'n Insights Hub · Remote · Dec 2023 to Oct 2025
-- Analyzed sales and customer data for five clients in retail, healthcare and finance.
+**Founder and Lead Analyst** · Bloom'n Insights Hub · Remote · Dec 2023 to Oct 2025
+- Advised 32 small and medium-sized enterprises in manufacturing, healthcare, education and trade on inventory management, financial planning and customer retention.
+- Analyzed sales and customer records for retail, healthcare and finance clients in Excel, SQL, Python and Power BI and reported recommendations to owners.
 - Segmented customers by recency, frequency and monetary value to support the design of targeted promotions.
 - Designed a data-capture sheet for Social and Labour Plan compliance reporting to standardize entries and reduce errors.
 
