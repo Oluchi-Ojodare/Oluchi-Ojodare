@@ -140,6 +140,11 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ## Experience
 
+**Lead Analyst** · Bloom'n Insights Hub · Remote · Dec 2023 to Oct 2025
+- Analyzed sales and customer data for five clients in retail, healthcare and finance.
+- Segmented customers by recency, frequency and monetary value to support the design of targeted promotions.
+- Designed a data-capture sheet for Social and Labour Plan compliance reporting to standardize entries and reduce errors.
+
 **Freelance Data Analyst** · Remote · 2019 to Oct 2025
 - Delivered data projects for clients in retail, healthcare and finance, from scoping requirements to final reports.
 - Combined three years of sales from more than 100 bike stores with customer demographics, which supported a product-mix and marketing change that lifted sales 8% year over year.
