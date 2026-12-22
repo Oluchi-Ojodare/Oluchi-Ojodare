@@ -179,8 +179,8 @@ First class (4.6 / 5.0 CGPA). Statistics, econometrics and research methods.
 
 ## Community
 
-- **SDGs Volunteer**, World's Largest Lesson · Nov 2020 to Dec 2021: facilitated discussion groups and reported quantitative and qualitative impact.
-- **State Champion**, Connected Development (CODE) · Jun 2021 to Dec 2021: led advocacy visits to ministries and agencies in Kwara State on budget transparency and FOI adoption.
+- **SDGs Advocacy Leader**, UNICEF and Project Everyone · Nov 2020 to Dec 2021: facilitated discussion groups and reported quantitative and qualitative impact.
+- **Kwara State Advocacy Leader**, Connected Development (CODE) · Jun 2021 to Dec 2021: led advocacy visits to ministries and agencies in Kwara State on budget transparency and FOI adoption.
 
 <details>
 <summary>Certifications</summary>
