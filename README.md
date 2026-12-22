@@ -156,7 +156,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 - Combined three years of sales from more than 100 bike stores with customer demographics, which supported a product-mix and marketing change that lifted sales 8% year over year.
 - Built Power BI dashboards and recurring reports in Excel, SQL and Google tools for day-to-day operational management.
 
-**Senior Business and Customer Communication Care Executive** · iSON Xperiences · Mar 2020 to Nov 2023
+**Senior Business and Customer Communication Executive** · iSON Xperiences · Mar 2020 to Nov 2023
 - Resolved at least 300 client queries a week within 24 hours, rebuilt strained client relationships by finding the causes of fall-outs, and exceeded department KPIs by 20% in the last five months.
 
 **Graduate Assistant** · University of Ilorin · Nov 2018 to Oct 2019
