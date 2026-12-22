@@ -10,8 +10,6 @@ I help organizations make decisions they can defend. For more than eight years I
 
 My work keeps returning to one question: **when can a data-driven system be trusted?** That covers how a database is designed so bad data cannot get in, whether a model's explanations stay stable when the data changes, and how far a prediction should be believed. The projects below are where I have been working on it.
 
-**Looking for:** business and data analyst roles, and PhD research in information systems and analytics.
-
 ---
 
 ## Core skills
@@ -25,9 +23,51 @@ My work keeps returning to one question: **when can a data-driven system be trus
 
 ---
 
-## Selected projects
+## Research
 
-### 1. Prioritising High Risk Credit Accounts
+### The Evolution of Tiered Governance in an Enterprise Platform Marketplace: Evidence from Epic Showroom
+*Working paper, research in progress*
+
+---
+
+### Do Good Predictions Come with Stable Explanations?
+*Python · survival analysis · scikit-survival*
+
+<a href="https://github.com/Oluchi-Ojodare/survival-analysis-explainability"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/survival-analysis-explainability/main/images/02_feature_importance_stability.png" alt="Feature-importance ranking stability across training sample sizes and survival models" width="100%"></a>
+
+**Research question:** A model can predict well and still tell a different story about which factors matter each time it is retrained. How does training sample size affect predictive performance and the stability of feature-importance rankings, and do overlapping training samples make explanations look more stable than they are?
+
+**What I did:** Compared Cox proportional hazards, Random Survival Forest and Gradient-Boosted Survival models on the GBSG2 breast cancer dataset (686 patients, 299 events). Evaluated with Harrell's and Uno's C-index, time-dependent AUC and the integrated Brier score with bootstrap intervals. Measured explanation stability with Spearman correlation, weighted Kendall's tau and a tie-aware top-3 Jaccard index across 25 paired samples at four sample sizes.
+
+**What I found:** The models predicted about equally well (C-index 0.689 to 0.707, with intervals that do not separate them), but explanation agreement varied with model and sample size. Overlapping samples made rankings look more stable: at 200 patients, Cox agreement was 0.78 with overlapping samples against 0.64 with disjoint ones. The write-up states its limits, including a single dataset and non-independent repeated samples.
+
+**Skills shown:** experimental design, survival modelling, resampling, explainability, honest reporting of limitations.
+
+[Repository and notebook](https://github.com/Oluchi-Ojodare/survival-analysis-explainability)
+
+---
+
+### What Explains Perceived Governance?
+*BNAN 565 · R · team of three*
+
+<a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="assets/governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
+<sub>Chart drawn from the final model's printed output (<code>governance_output.txt</code>) in the repository.</sub>
+
+**Business question:** Which country characteristics explain differences in perceived governance (Corruption Perceptions Index 2025) across 182 countries, and which countries do not fit the pattern?
+
+**What I did:** Built an explanatory multiple regression and tested it properly: Box-Tidwell linearity checks, generalized VIFs for multicollinearity, Koenker Breusch-Pagan for constant variance, and studentized residuals for outliers. Compared three variable-selection methods (stepwise BIC, best subsets, LASSO) before settling on the final model.
+
+**What I found:** Log GDP per capita, price level, civic engagement and region explain about 74% of the variation (R² = 0.740). Wealth carries the strongest evidence (t = 9.0). Libya scores 13 against a predicted 41.2, which marks it as a country whose governance is far worse than its economy would suggest.
+
+**Skills shown:** statistical modelling, diagnostics, model selection, interpretation for non-specialists, reproducible R.
+
+[Repository, script and full output](https://github.com/Oluchi-Ojodare/governance-regression)
+
+---
+
+## Applied analytics
+
+### Prioritising High Risk Credit Accounts
 *Fall 2026 competition · Python · MSBA team entry · second place*
 
 <a href="https://github.com/Oluchi-Ojodare/amex-credit-risk-2026"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/amex-credit-risk-2026/main/figures/04_policy_tiers.png" alt="Rate of later serious delinquency across four account-management tiers" width="100%"></a>
@@ -46,7 +86,7 @@ Independent student competition project, not affiliated with American Express. T
 
 ---
 
-### 2. Volunteer and Disaster Response Database
+### Volunteer and Disaster Response Database
 *MIS 531 · Oracle APEX, PL/SQL · team of three*
 
 <a href="https://github.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/arc-aznm-volunteer-disaster-db/main/docs/images/er_diagram.jpg" alt="Entity-relationship diagram for the volunteer and disaster response database" width="100%"></a>
@@ -63,7 +103,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 3. Predicting First-Time NBA All-Stars
+### Predicting First-Time NBA All-Stars
 *MIS 545 · Python, SHAP, Streamlit · team project*
 
 <a href="https://github.com/Oluchi-Ojodare/nba-allstar"><img src="assets/nba_app.png" alt="Streamlit app ranking emerging NBA players by predicted All-Star potential" width="100%"></a>
@@ -80,42 +120,7 @@ It is a course project with fictional data and is not affiliated with the Americ
 
 ---
 
-### 4. What Explains Perceived Governance?
-*BNAN 565 · R · team of three*
-
-<a href="https://github.com/Oluchi-Ojodare/governance-regression"><img src="assets/governance_model.png" alt="Bar chart of t-statistics for the final regression model of perceived governance" width="100%"></a>
-<sub>Chart drawn from the final model's printed output (<code>governance_output.txt</code>) in the repository.</sub>
-
-**Business question:** Which country characteristics explain differences in perceived governance (Corruption Perceptions Index 2025) across 182 countries, and which countries do not fit the pattern?
-
-**What I did:** Built an explanatory multiple regression and tested it properly: Box-Tidwell linearity checks, generalized VIFs for multicollinearity, Koenker Breusch-Pagan for constant variance, and studentized residuals for outliers. Compared three variable-selection methods (stepwise BIC, best subsets, LASSO) before settling on the final model.
-
-**What I found:** Log GDP per capita, price level, civic engagement and region explain about 74% of the variation (R² = 0.740). Wealth carries the strongest evidence (t = 9.0). Libya scores 13 against a predicted 41.2, which marks it as a country whose governance is far worse than its economy would suggest.
-
-**Skills shown:** statistical modelling, diagnostics, model selection, interpretation for non-specialists, reproducible R.
-
-[Repository, script and full output](https://github.com/Oluchi-Ojodare/governance-regression)
-
----
-
-### 5. Do Good Predictions Come with Stable Explanations?
-*Python · survival analysis · scikit-survival*
-
-<a href="https://github.com/Oluchi-Ojodare/survival-analysis-explainability"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/survival-analysis-explainability/main/images/02_feature_importance_stability.png" alt="Feature-importance ranking stability across training sample sizes and survival models" width="100%"></a>
-
-**Research question:** A model can predict well and still tell a different story about which factors matter each time it is retrained. How does training sample size affect predictive performance and the stability of feature-importance rankings, and do overlapping training samples make explanations look more stable than they are?
-
-**What I did:** Compared Cox proportional hazards, Random Survival Forest and Gradient-Boosted Survival models on the GBSG2 breast cancer dataset (686 patients, 299 events). Evaluated with Harrell's and Uno's C-index, time-dependent AUC and the integrated Brier score with bootstrap intervals. Measured explanation stability with Spearman correlation, weighted Kendall's tau and a tie-aware top-3 Jaccard index across 25 paired samples at four sample sizes.
-
-**What I found:** The models predicted about equally well (C-index 0.689 to 0.707, with intervals that do not separate them), but explanation agreement varied with model and sample size. Overlapping samples made rankings look more stable: at 200 patients, Cox agreement was 0.78 with overlapping samples against 0.64 with disjoint ones. The write-up states its limits, including a single dataset and non-independent repeated samples.
-
-**Skills shown:** experimental design, survival modelling, resampling, explainability, honest reporting of limitations.
-
-[Repository and notebook](https://github.com/Oluchi-Ojodare/survival-analysis-explainability)
-
----
-
-### 6. Titanic Survival Predictor
+### Titanic Survival Predictor
 *Python, scikit-learn, Streamlit*
 
 <a href="https://github.com/Oluchi-Ojodare/Titanic_explainability_app"><img src="assets/titanic_app.png" alt="Streamlit app comparing survival predictions from three models for one passenger" width="70%"></a>
@@ -166,6 +171,11 @@ Coursework includes database design (MIS 531), data mining and machine learning 
 **BSc, Economics and Development Studies** · Federal University Otuoke · 2014 to 2018
 
 First class (4.6 / 5.0 CGPA). Statistics, econometrics and research methods.
+
+## Selected programs
+
+- **Sports and Entertainment Analytics (SEA) Scholars Program**, HSLopez School of Business Analytics, University of Arizona · Fall 2026 to present: inaugural cohort, one of 15 students selected competitively.
+- **HealthTech Catalysts: Student Innovators in AI and Data Science**, Center for Management Innovations in Healthcare, University of Arizona · Spring 2027: selected participant.
 
 ## Community
 
